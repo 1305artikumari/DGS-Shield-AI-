@@ -1,0 +1,8 @@
+{
+  "total": 100000,
+  "legitimate": 50000,
+  "dga": 50000,
+  "train": 70000,
+  "validation": 15000,
+  "test": 15000
+}
