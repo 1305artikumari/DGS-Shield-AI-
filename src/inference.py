@@ -26,7 +26,15 @@ class ModelRepository:
 
     @property
     def model_names(self) -> list[str]:
-        return list(self.registry["models"])
+        names = list(self.registry["models"])
+        try:
+            import tensorflow  # noqa: F401
+            return names
+        except ImportError:
+            return [
+                name for name in names
+                if self.registry["models"][name].get("type") != "deep_learning"
+            ]
 
     @property
     def best_model_name(self) -> str:
