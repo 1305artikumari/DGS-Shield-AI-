@@ -7,5 +7,4 @@ venv/
 .vscode/
 .DS_Store
 results/*.log
-models/*.joblib
-models/*.keras
+models/random_forest.joblib
